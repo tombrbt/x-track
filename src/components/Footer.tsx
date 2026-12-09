@@ -1,4 +1,3 @@
-import { ShieldCheck } from "lucide-react";
 
 const cols = [
   {
@@ -21,15 +20,9 @@ export default function Footer() {
       <div className="container-x py-14">
         <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
-            <div className="flex items-center gap-2.5">
-              <span className="grid h-9 w-9 place-items-center rounded-lg bg-brand/15 ring-1 ring-brand/50">
-                <ShieldCheck className="h-5 w-5 text-brand-bright" />
-              </span>
-              <span className="font-display text-lg font-extrabold tracking-wide">
-                X-<span className="text-brand-bright">TRACK</span>
-              </span>
-            </div>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/logo.png" alt="X-TRACK" className="h-8 w-auto" />
+            <p className="mt-6 max-w-xs text-sm/6 text-balance text-gray-300">
               Sécurité. Contrôle. Tranquillité. Le boîtier connecté qui protège
               les flottes de poids lourds en temps réel.
             </p>
@@ -37,15 +30,15 @@ export default function Footer() {
 
           {cols.map((col) => (
             <div key={col.title}>
-              <p className="font-display text-xs font-semibold uppercase tracking-[0.18em] text-muted-dim">
+              <p className="text-sm/6 font-semibold text-white">
                 {col.title}
               </p>
-              <ul className="mt-4 space-y-2.5">
+              <ul className="mt-6 space-y-4">
                 {col.links.map((link) => (
                   <li key={link}>
                     <a
                       href="#"
-                      className="text-sm text-muted transition-colors hover:text-white"
+                      className="text-sm/6 text-gray-400 transition-colors hover:text-white"
                     >
                       {link}
                     </a>
@@ -56,7 +49,7 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/[0.07] pt-6 text-xs text-muted-dim sm:flex-row">
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/[0.07] pt-8 text-sm/6 text-gray-400 sm:flex-row">
           <p>© {new Date().getFullYear()} X-TRACK. Tous droits réservés.</p>
           <div className="flex gap-5">
             <a href="#" className="hover:text-white">Mentions légales</a>

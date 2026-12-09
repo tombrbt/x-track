@@ -6,3 +6,11 @@
 *.pem
 .env*
 next-env.d.ts
+
+# Fichiers de travail (hors site)
+Capture d*.png
+wireframe*.png
+Point cl*.png
+*.zip
+/imgHero.jpeg
+tsconfig.tsbuildinfo

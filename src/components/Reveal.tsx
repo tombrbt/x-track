@@ -32,7 +32,9 @@ export default function Reveal({ children, delay = 0, className = "" }: RevealPr
     <div
       ref={ref}
       className={`reveal ${visible ? "is-visible" : ""} ${className}`}
-      style={{ transitionDelay: `${delay}ms` }}
+      // Délai appliqué seulement à l'apparition (opacity, transform) ; les autres
+      // transitions (ex. zoom au survol) restent instantanées.
+      style={{ transitionDelay: `${delay}ms, ${delay}ms, 0ms` }}
     >
       {children}
     </div>
